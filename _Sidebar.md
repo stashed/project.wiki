@@ -1,2 +1,2 @@
-- [[Debugging-Various-Stash-Issues]]
-  - [[Repository-Get-Locked]]
+- [[Debugging Various Stash Issues|Debugging-Various-Stash-Issues]]
+  - [[Repository Get Locked|Repository-Get-Locked]]
