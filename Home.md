@@ -1,3 +1,8 @@
-Welcome to the project wiki!
+**Welcome to Stash Wiki!**
 
-For organizing the contents, you can follow [this post](https://labs.inn.org/2014/05/19/applying-git-to-github-wikis/).
+Here, we track various Stash issue faced by our customers and how to resolve them.
+
+#### Table Of Contents
+
+- [Repository Get Locked](https://github.com/stashed/project/wiki/Repository-Get-Locked)
+- [failed to read all source data during backup](https://github.com/stashed/project/wiki/failed-to-read-all-source-data-during-backup)
